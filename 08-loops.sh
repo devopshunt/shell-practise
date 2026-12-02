@@ -31,7 +31,7 @@ if [ $? -eq 0 ] ; then
     echo "MYSQL is already installed ....SKIPPING"
 else
     echo "Installing MYSQL"
-    dnf install msql -y &>> $LOGS_FILE
+    dnf install mysql -y &>> $LOGS_FILE
     VALIDATE MySQL $?    
 fi               
 
