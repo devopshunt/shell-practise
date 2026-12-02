@@ -4,6 +4,8 @@
 USERID=$(id -u)
 LOGS_DIR=/var/log/shell-logs
 LOGS_FILE="$LOGS_DIR/$0.log"  #### point to path /home/ec2-user/shell-logs/07-install-outputlogs.sh.log
+TIMESTAMP=$(date "+%Y-%m-%d %H:%M:%S")
+
 
 ####Check if user has root access or not#####
 if [ $USERID -ne 0 ] ; then
@@ -17,10 +19,10 @@ fi
 ###Second arg ---> exit codes
 VALIDATE(){
     if [ $? -ne 0 ] ; then
-        echo "Installing MYSQL is ....FAILED" 
+        echo "$TIMESTAMP [ERROR] Installing MYSQL is ....FAILED" 
         exit 1
     else
-        echo "Installing MYSQL is ...SUCCESS"
+        echo "$TIMESTAMP [INFO] Installing MYSQL is ...SUCCESS"
     fi
 }
 
