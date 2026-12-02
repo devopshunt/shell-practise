@@ -4,7 +4,11 @@
 USERID=$(id -u)
 LOGS_DIR=/var/log/shell-logs
 LOGS_FILE="$LOGS_DIR/$0.log"  #### point to path /home/ec2-user/shell-logs/07-install-outputlogs.sh.log
-TIMESTAMP=$(date "+%Y-%m-%d %H:%M:%S" '\e[31m')
+TIMESTAMP=$(date "+%Y-%m-%d %H:%M:%S")
+R="\e[31m"
+G="\e[32m"
+Y="\e[33m"
+N="\e[0m"
 
 
 ####Check if user has root access or not#####
