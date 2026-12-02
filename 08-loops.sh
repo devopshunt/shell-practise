@@ -23,10 +23,10 @@ fi
 ###Second arg ---> exit codes
 VALIDATE(){
     if [ $? -ne 0 ] ; then
-        echo "$TIMESTAMP [ERROR] Installing MYSQL is ....$R FAILED $N" 
+        echo -e "$TIMESTAMP [ERROR] Installing MYSQL is ....$R FAILED $N" 
         exit 1
     else
-        echo "$TIMESTAMP [INFO] Installing MYSQL is ... $G SUCCESS $N"
+        echo -e "$TIMESTAMP [INFO] Installing MYSQL is ... $G SUCCESS $N"
     fi
 }
 
