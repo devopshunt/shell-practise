@@ -1,5 +1,12 @@
 #!bin/bash
 
+##GEneric steps to execute and writing preparation ###
+##Number of parameters
+##check directory exists or not
+##find the files *.log,file type file, 14 days old
+##if found files older than 14 days then delete it
+##checking no files to delete
+ 
 SOURCE_DIR=$1
 DAYS=${2: -14} ##default check for 14 days###
 
